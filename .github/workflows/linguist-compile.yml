@@ -1,0 +1,40 @@
+name: GitHub Linguist grammar compilation
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  linguist-compile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out grammar repository
+        uses: actions/checkout@v4
+
+      - name: Clone official GitHub Linguist
+        run: |
+          git clone --depth 1 https://github.com/github-linguist/linguist.git linguist
+          git -C linguist submodule update --init --depth 1
+
+      - name: Install system dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libicu-dev
+
+      - name: Set up Ruby and install Linguist dependencies
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.4'
+          bundler-cache: true
+          working-directory: linguist
+
+      - name: Compile this grammar with the official Linguist tool
+        working-directory: linguist
+        run: |
+          ./script/add-grammar https://github.com/${GITHUB_REPOSITORY}
