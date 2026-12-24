@@ -1,10 +1,13 @@
-name: Grammar validation
+name: Grammar validation and VSIX package
 
 on:
   push:
     branches: [main]
   pull_request:
     branches: [main]
+
+permissions:
+  contents: read
 
 jobs:
   test:
@@ -14,4 +17,14 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: npm test
+      - name: Validate grammar and extension
+        run: npm test
+      - name: Package VS Code extension
+        run: npx --yes @vscode/vsce package --no-dependencies
+      - name: Upload VSIX artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: axt-core-language-support-vsix
+          path: '*.vsix'
+          if-no-files-found: error
+          retention-days: 30
