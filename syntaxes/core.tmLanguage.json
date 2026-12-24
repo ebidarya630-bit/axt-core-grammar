@@ -187,7 +187,7 @@
     },
     "embedded-html": {
       "name": "meta.embedded.html.core",
-      "begin": "(<)(html)(\\\\s*>)",
+      "begin": "(<)(html)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -199,7 +199,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(html)(\\\\s*>)",
+      "end": "(</)(html)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -219,7 +219,7 @@
     },
     "embedded-css": {
       "name": "meta.embedded.css.core",
-      "begin": "(<)(css)(\\\\s*>)",
+      "begin": "(<)(css)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -231,7 +231,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(css)(\\\\s*>)",
+      "end": "(</)(css)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -251,7 +251,7 @@
     },
     "embedded-javascript": {
       "name": "meta.embedded.javascript.core",
-      "begin": "(<)(javascript|js)(\\\\s*>)",
+      "begin": "(<)(javascript|js)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -263,7 +263,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(javascript|js)(\\\\s*>)",
+      "end": "(</)(javascript|js)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -444,7 +444,7 @@
     },
     "embedded-typescript": {
       "name": "meta.embedded.typescript.core",
-      "begin": "(<)(typescript|ts)(\\\\s*>)",
+      "begin": "(<)(typescript|ts)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -456,7 +456,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(typescript|ts)(\\\\s*>)",
+      "end": "(</)(typescript|ts)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -476,7 +476,7 @@
     },
     "embedded-jsx": {
       "name": "meta.embedded.jsx.core",
-      "begin": "(<)(jsx)(\\\\s*>)",
+      "begin": "(<)(jsx)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -488,7 +488,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(jsx)(\\\\s*>)",
+      "end": "(</)(jsx)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -508,7 +508,7 @@
     },
     "embedded-tsx": {
       "name": "meta.embedded.tsx.core",
-      "begin": "(<)(tsx)(\\\\s*>)",
+      "begin": "(<)(tsx)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -520,7 +520,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(tsx)(\\\\s*>)",
+      "end": "(</)(tsx)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -540,7 +540,7 @@
     },
     "embedded-python": {
       "name": "meta.embedded.python.core",
-      "begin": "(<)(python|py)(\\\\s*>)",
+      "begin": "(<)(python|py)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -552,7 +552,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(python|py)(\\\\s*>)",
+      "end": "(</)(python|py)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -572,7 +572,7 @@
     },
     "embedded-java": {
       "name": "meta.embedded.java.core",
-      "begin": "(<)(java)(\\\\s*>)",
+      "begin": "(<)(java)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -584,7 +584,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(java)(\\\\s*>)",
+      "end": "(</)(java)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -604,7 +604,7 @@
     },
     "embedded-kotlin": {
       "name": "meta.embedded.kotlin.core",
-      "begin": "(<)(kotlin)(\\\\s*>)",
+      "begin": "(<)(kotlin)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -616,7 +616,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(kotlin)(\\\\s*>)",
+      "end": "(</)(kotlin)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -636,7 +636,7 @@
     },
     "embedded-swift": {
       "name": "meta.embedded.swift.core",
-      "begin": "(<)(swift)(\\\\s*>)",
+      "begin": "(<)(swift)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -648,7 +648,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(swift)(\\\\s*>)",
+      "end": "(</)(swift)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -668,7 +668,7 @@
     },
     "embedded-go": {
       "name": "meta.embedded.go.core",
-      "begin": "(<)(go)(\\\\s*>)",
+      "begin": "(<)(go)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -680,7 +680,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(go)(\\\\s*>)",
+      "end": "(</)(go)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -700,7 +700,7 @@
     },
     "embedded-rust": {
       "name": "meta.embedded.rust.core",
-      "begin": "(<)(rust|rs)(\\\\s*>)",
+      "begin": "(<)(rust|rs)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -712,7 +712,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(rust|rs)(\\\\s*>)",
+      "end": "(</)(rust|rs)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -732,7 +732,7 @@
     },
     "embedded-c": {
       "name": "meta.embedded.c.core",
-      "begin": "(<)(c)(\\\\s*>)",
+      "begin": "(<)(c)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -744,7 +744,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(c)(\\\\s*>)",
+      "end": "(</)(c)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -764,7 +764,7 @@
     },
     "embedded-cpp": {
       "name": "meta.embedded.cpp.core",
-      "begin": "(<)(cpp)(\\\\s*>)",
+      "begin": "(<)(cpp)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -776,7 +776,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(cpp)(\\\\s*>)",
+      "end": "(</)(cpp)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -796,7 +796,7 @@
     },
     "embedded-csharp": {
       "name": "meta.embedded.csharp.core",
-      "begin": "(<)(csharp|cs)(\\\\s*>)",
+      "begin": "(<)(csharp|cs)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -808,7 +808,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(csharp|cs)(\\\\s*>)",
+      "end": "(</)(csharp|cs)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -828,7 +828,7 @@
     },
     "embedded-php": {
       "name": "meta.embedded.php.core",
-      "begin": "(<)(php)(\\\\s*>)",
+      "begin": "(<)(php)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -840,7 +840,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(php)(\\\\s*>)",
+      "end": "(</)(php)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -860,7 +860,7 @@
     },
     "embedded-ruby": {
       "name": "meta.embedded.ruby.core",
-      "begin": "(<)(ruby|rb)(\\\\s*>)",
+      "begin": "(<)(ruby|rb)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -872,7 +872,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(ruby|rb)(\\\\s*>)",
+      "end": "(</)(ruby|rb)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -892,7 +892,7 @@
     },
     "embedded-sql": {
       "name": "meta.embedded.sql.core",
-      "begin": "(<)(sql)(\\\\s*>)",
+      "begin": "(<)(sql)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -904,7 +904,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(sql)(\\\\s*>)",
+      "end": "(</)(sql)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -924,7 +924,7 @@
     },
     "embedded-shell": {
       "name": "meta.embedded.shell.core",
-      "begin": "(<)(bash|sh|shell|zsh)(\\\\s*>)",
+      "begin": "(<)(bash|sh|shell|zsh)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -936,7 +936,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(bash|sh|shell|zsh)(\\\\s*>)",
+      "end": "(</)(bash|sh|shell|zsh)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -956,7 +956,7 @@
     },
     "embedded-powershell": {
       "name": "meta.embedded.powershell.core",
-      "begin": "(<)(powershell|ps1|psm1)(\\\\s*>)",
+      "begin": "(<)(powershell|ps1|psm1)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -968,7 +968,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(powershell|ps1|psm1)(\\\\s*>)",
+      "end": "(</)(powershell|ps1|psm1)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -988,7 +988,7 @@
     },
     "embedded-lua": {
       "name": "meta.embedded.lua.core",
-      "begin": "(<)(lua)(\\\\s*>)",
+      "begin": "(<)(lua)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1000,7 +1000,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(lua)(\\\\s*>)",
+      "end": "(</)(lua)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1020,7 +1020,7 @@
     },
     "embedded-perl": {
       "name": "meta.embedded.perl.core",
-      "begin": "(<)(perl)(\\\\s*>)",
+      "begin": "(<)(perl)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1032,7 +1032,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(perl)(\\\\s*>)",
+      "end": "(</)(perl)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1052,7 +1052,7 @@
     },
     "embedded-r": {
       "name": "meta.embedded.r.core",
-      "begin": "(<)(r)(\\\\s*>)",
+      "begin": "(<)(r)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1064,7 +1064,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(r)(\\\\s*>)",
+      "end": "(</)(r)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1084,7 +1084,7 @@
     },
     "embedded-scala": {
       "name": "meta.embedded.scala.core",
-      "begin": "(<)(scala)(\\\\s*>)",
+      "begin": "(<)(scala)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1096,7 +1096,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(scala)(\\\\s*>)",
+      "end": "(</)(scala)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1116,7 +1116,7 @@
     },
     "embedded-dart": {
       "name": "meta.embedded.dart.core",
-      "begin": "(<)(dart)(\\\\s*>)",
+      "begin": "(<)(dart)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1128,7 +1128,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(dart)(\\\\s*>)",
+      "end": "(</)(dart)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1148,7 +1148,7 @@
     },
     "embedded-elixir": {
       "name": "meta.embedded.elixir.core",
-      "begin": "(<)(elixir)(\\\\s*>)",
+      "begin": "(<)(elixir)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1160,7 +1160,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(elixir)(\\\\s*>)",
+      "end": "(</)(elixir)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1180,7 +1180,7 @@
     },
     "embedded-haskell": {
       "name": "meta.embedded.haskell.core",
-      "begin": "(<)(haskell)(\\\\s*>)",
+      "begin": "(<)(haskell)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1192,7 +1192,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(haskell)(\\\\s*>)",
+      "end": "(</)(haskell)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1212,7 +1212,7 @@
     },
     "embedded-objectivec": {
       "name": "meta.embedded.objectivec.core",
-      "begin": "(<)(objectivec|objc)(\\\\s*>)",
+      "begin": "(<)(objectivec|objc)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1224,7 +1224,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(objectivec|objc)(\\\\s*>)",
+      "end": "(</)(objectivec|objc)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1244,7 +1244,7 @@
     },
     "embedded-assembly": {
       "name": "meta.embedded.assembly.core",
-      "begin": "(<)(assembly|asm)(\\\\s*>)",
+      "begin": "(<)(assembly|asm)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1256,7 +1256,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(assembly|asm)(\\\\s*>)",
+      "end": "(</)(assembly|asm)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1276,7 +1276,7 @@
     },
     "embedded-solidity": {
       "name": "meta.embedded.solidity.core",
-      "begin": "(<)(solidity|sol)(\\\\s*>)",
+      "begin": "(<)(solidity|sol)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1288,7 +1288,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(solidity|sol)(\\\\s*>)",
+      "end": "(</)(solidity|sol)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1308,7 +1308,7 @@
     },
     "embedded-graphql": {
       "name": "meta.embedded.graphql.core",
-      "begin": "(<)(graphql)(\\\\s*>)",
+      "begin": "(<)(graphql)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1320,7 +1320,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(graphql)(\\\\s*>)",
+      "end": "(</)(graphql)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1340,7 +1340,7 @@
     },
     "embedded-json": {
       "name": "meta.embedded.json.core",
-      "begin": "(<)(json)(\\\\s*>)",
+      "begin": "(<)(json)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1352,7 +1352,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(json)(\\\\s*>)",
+      "end": "(</)(json)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1372,7 +1372,7 @@
     },
     "embedded-json5": {
       "name": "meta.embedded.json5.core",
-      "begin": "(<)(json5)(\\\\s*>)",
+      "begin": "(<)(json5)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1384,7 +1384,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(json5)(\\\\s*>)",
+      "end": "(</)(json5)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1404,7 +1404,7 @@
     },
     "embedded-jsonc": {
       "name": "meta.embedded.jsonc.core",
-      "begin": "(<)(jsonc)(\\\\s*>)",
+      "begin": "(<)(jsonc)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1416,7 +1416,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(jsonc)(\\\\s*>)",
+      "end": "(</)(jsonc)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1436,7 +1436,7 @@
     },
     "embedded-yaml": {
       "name": "meta.embedded.yaml.core",
-      "begin": "(<)(yaml|yml)(\\\\s*>)",
+      "begin": "(<)(yaml|yml)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1448,7 +1448,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(yaml|yml)(\\\\s*>)",
+      "end": "(</)(yaml|yml)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1468,7 +1468,7 @@
     },
     "embedded-toml": {
       "name": "meta.embedded.toml.core",
-      "begin": "(<)(toml)(\\\\s*>)",
+      "begin": "(<)(toml)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1480,7 +1480,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(toml)(\\\\s*>)",
+      "end": "(</)(toml)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1500,7 +1500,7 @@
     },
     "embedded-xml": {
       "name": "meta.embedded.xml.core",
-      "begin": "(<)(xml)(\\\\s*>)",
+      "begin": "(<)(xml)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1512,7 +1512,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(xml)(\\\\s*>)",
+      "end": "(</)(xml)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1532,7 +1532,7 @@
     },
     "embedded-markdown": {
       "name": "meta.embedded.markdown.core",
-      "begin": "(<)(markdown|md)(\\\\s*>)",
+      "begin": "(<)(markdown|md)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1544,7 +1544,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(markdown|md)(\\\\s*>)",
+      "end": "(</)(markdown|md)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1564,7 +1564,7 @@
     },
     "embedded-mdx": {
       "name": "meta.embedded.mdx.core",
-      "begin": "(<)(mdx)(\\\\s*>)",
+      "begin": "(<)(mdx)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1576,7 +1576,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(mdx)(\\\\s*>)",
+      "end": "(</)(mdx)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1596,7 +1596,7 @@
     },
     "embedded-dockerfile": {
       "name": "meta.embedded.dockerfile.core",
-      "begin": "(<)(dockerfile)(\\\\s*>)",
+      "begin": "(<)(dockerfile)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1608,7 +1608,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(dockerfile)(\\\\s*>)",
+      "end": "(</)(dockerfile)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1628,7 +1628,7 @@
     },
     "embedded-angular": {
       "name": "meta.embedded.angular.core",
-      "begin": "(<)(angular)(\\\\s*>)",
+      "begin": "(<)(angular)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1640,7 +1640,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(angular)(\\\\s*>)",
+      "end": "(</)(angular)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1660,7 +1660,7 @@
     },
     "embedded-vue": {
       "name": "meta.embedded.vue.core",
-      "begin": "(<)(vue)(\\\\s*>)",
+      "begin": "(<)(vue)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1672,7 +1672,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(vue)(\\\\s*>)",
+      "end": "(</)(vue)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1692,7 +1692,7 @@
     },
     "embedded-less": {
       "name": "meta.embedded.less.core",
-      "begin": "(<)(less)(\\\\s*>)",
+      "begin": "(<)(less)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1704,7 +1704,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(less)(\\\\s*>)",
+      "end": "(</)(less)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1724,7 +1724,7 @@
     },
     "embedded-scss": {
       "name": "meta.embedded.scss.core",
-      "begin": "(<)(scss)(\\\\s*>)",
+      "begin": "(<)(scss)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1736,7 +1736,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(scss)(\\\\s*>)",
+      "end": "(</)(scss)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1756,7 +1756,7 @@
     },
     "embedded-flow": {
       "name": "meta.embedded.flow.core",
-      "begin": "(<)(flow)(\\\\s*>)",
+      "begin": "(<)(flow)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1768,7 +1768,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(flow)(\\\\s*>)",
+      "end": "(</)(flow)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1788,7 +1788,7 @@
     },
     "embedded-svelte": {
       "name": "meta.embedded.svelte.core",
-      "begin": "(<)(svelte)(\\\\s*>)",
+      "begin": "(<)(svelte)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1800,7 +1800,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(svelte)(\\\\s*>)",
+      "end": "(</)(svelte)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1820,7 +1820,7 @@
     },
     "embedded-properties": {
       "name": "meta.embedded.properties.core",
-      "begin": "(<)(properties)(\\\\s*>)",
+      "begin": "(<)(properties)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1832,7 +1832,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(properties)(\\\\s*>)",
+      "end": "(</)(properties)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1852,7 +1852,7 @@
     },
     "embedded-astro": {
       "name": "meta.embedded.astro.core",
-      "begin": "(<)(astro)(\\\\s*>)",
+      "begin": "(<)(astro)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1864,7 +1864,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(astro)(\\\\s*>)",
+      "end": "(</)(astro)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1884,7 +1884,7 @@
     },
     "embedded-jinja": {
       "name": "meta.embedded.jinja.core",
-      "begin": "(<)(jinja|jinja2)(\\\\s*>)",
+      "begin": "(<)(jinja|jinja2)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1896,7 +1896,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(jinja|jinja2)(\\\\s*>)",
+      "end": "(</)(jinja|jinja2)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1916,7 +1916,7 @@
     },
     "embedded-twig": {
       "name": "meta.embedded.twig.core",
-      "begin": "(<)(twig)(\\\\s*>)",
+      "begin": "(<)(twig)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1928,7 +1928,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(twig)(\\\\s*>)",
+      "end": "(</)(twig)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1948,7 +1948,7 @@
     },
     "embedded-zig": {
       "name": "meta.embedded.zig.core",
-      "begin": "(<)(zig)(\\\\s*>)",
+      "begin": "(<)(zig)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1960,7 +1960,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(zig)(\\\\s*>)",
+      "end": "(</)(zig)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1980,7 +1980,7 @@
     },
     "embedded-wgsl": {
       "name": "meta.embedded.wgsl.core",
-      "begin": "(<)(wgsl)(\\\\s*>)",
+      "begin": "(<)(wgsl)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -1992,7 +1992,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(wgsl)(\\\\s*>)",
+      "end": "(</)(wgsl)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -2012,7 +2012,7 @@
     },
     "embedded-protobuf": {
       "name": "meta.embedded.protobuf.core",
-      "begin": "(<)(protobuf|proto)(\\\\s*>)",
+      "begin": "(<)(protobuf|proto)(\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -2024,7 +2024,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(protobuf|proto)(\\\\s*>)",
+      "end": "(</)(protobuf|proto)(\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
