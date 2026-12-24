@@ -41,6 +41,10 @@ code --install-extension axt-core-language-support-0.2.0.vsix
 
 This extension provides editor language support. It does not bundle the CORE runtime, execute source code, or claim that every embedded language is executable by CORE. Use the [CORE implementation](https://github.com/ebidarya630-bit/core) for parsing, analysis, and runtime APIs.
 
+## Repository family map
+
+See the [official AXT CORE repository family map](https://github.com/ebidarya630-bit/core/blob/main/docs/repositories.md) for how the implementation, program showcase, and editor tooling fit together.
+
 ## Related repositories
 
 - [AXT CORE implementation](https://github.com/ebidarya630-bit/core)
