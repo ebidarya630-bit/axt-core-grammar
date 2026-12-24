@@ -20,7 +20,7 @@ jobs:
       - name: Clone official GitHub Linguist
         run: |
           git clone --depth 1 https://github.com/github-linguist/linguist.git linguist
-          git -C linguist submodule update --init --depth 1
+          git -C linguist submodule init
 
       - name: Install system dependencies
         run: |
