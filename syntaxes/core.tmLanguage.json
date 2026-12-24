@@ -10,13 +10,160 @@
       "include": "#comments"
     },
     {
-      "include": "#embedded-html"
-    },
-    {
       "include": "#embedded-css"
     },
     {
       "include": "#embedded-javascript"
+    },
+    {
+      "include": "#embedded-typescript"
+    },
+    {
+      "include": "#embedded-jsx"
+    },
+    {
+      "include": "#embedded-tsx"
+    },
+    {
+      "include": "#embedded-python"
+    },
+    {
+      "include": "#embedded-java"
+    },
+    {
+      "include": "#embedded-kotlin"
+    },
+    {
+      "include": "#embedded-swift"
+    },
+    {
+      "include": "#embedded-go"
+    },
+    {
+      "include": "#embedded-rust"
+    },
+    {
+      "include": "#embedded-c"
+    },
+    {
+      "include": "#embedded-cpp"
+    },
+    {
+      "include": "#embedded-csharp"
+    },
+    {
+      "include": "#embedded-php"
+    },
+    {
+      "include": "#embedded-ruby"
+    },
+    {
+      "include": "#embedded-sql"
+    },
+    {
+      "include": "#embedded-shell"
+    },
+    {
+      "include": "#embedded-powershell"
+    },
+    {
+      "include": "#embedded-lua"
+    },
+    {
+      "include": "#embedded-perl"
+    },
+    {
+      "include": "#embedded-r"
+    },
+    {
+      "include": "#embedded-scala"
+    },
+    {
+      "include": "#embedded-dart"
+    },
+    {
+      "include": "#embedded-elixir"
+    },
+    {
+      "include": "#embedded-haskell"
+    },
+    {
+      "include": "#embedded-objectivec"
+    },
+    {
+      "include": "#embedded-assembly"
+    },
+    {
+      "include": "#embedded-solidity"
+    },
+    {
+      "include": "#embedded-graphql"
+    },
+    {
+      "include": "#embedded-json"
+    },
+    {
+      "include": "#embedded-json5"
+    },
+    {
+      "include": "#embedded-jsonc"
+    },
+    {
+      "include": "#embedded-yaml"
+    },
+    {
+      "include": "#embedded-toml"
+    },
+    {
+      "include": "#embedded-xml"
+    },
+    {
+      "include": "#embedded-markdown"
+    },
+    {
+      "include": "#embedded-mdx"
+    },
+    {
+      "include": "#embedded-dockerfile"
+    },
+    {
+      "include": "#embedded-angular"
+    },
+    {
+      "include": "#embedded-vue"
+    },
+    {
+      "include": "#embedded-less"
+    },
+    {
+      "include": "#embedded-scss"
+    },
+    {
+      "include": "#embedded-flow"
+    },
+    {
+      "include": "#embedded-svelte"
+    },
+    {
+      "include": "#embedded-properties"
+    },
+    {
+      "include": "#embedded-astro"
+    },
+    {
+      "include": "#embedded-jinja"
+    },
+    {
+      "include": "#embedded-twig"
+    },
+    {
+      "include": "#embedded-zig"
+    },
+    {
+      "include": "#embedded-wgsl"
+    },
+    {
+      "include": "#embedded-protobuf"
     },
     {
       "include": "#mci"
@@ -40,7 +187,7 @@
     },
     "embedded-html": {
       "name": "meta.embedded.html.core",
-      "begin": "(<)(html)(\\s*>)",
+      "begin": "(<)(html)(\\\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -52,7 +199,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(html)(\\s*>)",
+      "end": "(</)(html)(\\\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -72,7 +219,7 @@
     },
     "embedded-css": {
       "name": "meta.embedded.css.core",
-      "begin": "(<)(css)(\\s*>)",
+      "begin": "(<)(css)(\\\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -84,7 +231,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(css)(\\s*>)",
+      "end": "(</)(css)(\\\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -103,8 +250,8 @@
       ]
     },
     "embedded-javascript": {
-      "name": "meta.embedded.js.core",
-      "begin": "(<)(javascript|js)(\\s*>)",
+      "name": "meta.embedded.javascript.core",
+      "begin": "(<)(javascript|js)(\\\\s*>)",
       "beginCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -116,7 +263,7 @@
           "name": "punctuation.definition.tag.end.core"
         }
       },
-      "end": "(</)(javascript|js)(\\s*>)",
+      "end": "(</)(javascript|js)(\\\\s*>)",
       "endCaptures": {
         "1": {
           "name": "punctuation.definition.tag.begin.core"
@@ -292,6 +439,1606 @@
         {
           "name": "punctuation.definition.tag.self-closing.core",
           "match": "/(?=\\s*>)"
+        }
+      ]
+    },
+    "embedded-typescript": {
+      "name": "meta.embedded.typescript.core",
+      "begin": "(<)(typescript|ts)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(typescript|ts)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.ts"
+        }
+      ]
+    },
+    "embedded-jsx": {
+      "name": "meta.embedded.jsx.core",
+      "begin": "(<)(jsx)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(jsx)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.jsx"
+        }
+      ]
+    },
+    "embedded-tsx": {
+      "name": "meta.embedded.tsx.core",
+      "begin": "(<)(tsx)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(tsx)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.tsx"
+        }
+      ]
+    },
+    "embedded-python": {
+      "name": "meta.embedded.python.core",
+      "begin": "(<)(python|py)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(python|py)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.python"
+        }
+      ]
+    },
+    "embedded-java": {
+      "name": "meta.embedded.java.core",
+      "begin": "(<)(java)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(java)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.java"
+        }
+      ]
+    },
+    "embedded-kotlin": {
+      "name": "meta.embedded.kotlin.core",
+      "begin": "(<)(kotlin)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(kotlin)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.kotlin"
+        }
+      ]
+    },
+    "embedded-swift": {
+      "name": "meta.embedded.swift.core",
+      "begin": "(<)(swift)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(swift)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.swift"
+        }
+      ]
+    },
+    "embedded-go": {
+      "name": "meta.embedded.go.core",
+      "begin": "(<)(go)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(go)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.go"
+        }
+      ]
+    },
+    "embedded-rust": {
+      "name": "meta.embedded.rust.core",
+      "begin": "(<)(rust|rs)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(rust|rs)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.rust"
+        }
+      ]
+    },
+    "embedded-c": {
+      "name": "meta.embedded.c.core",
+      "begin": "(<)(c)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(c)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.c"
+        }
+      ]
+    },
+    "embedded-cpp": {
+      "name": "meta.embedded.cpp.core",
+      "begin": "(<)(cpp)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(cpp)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.cpp"
+        }
+      ]
+    },
+    "embedded-csharp": {
+      "name": "meta.embedded.csharp.core",
+      "begin": "(<)(csharp|cs)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(csharp|cs)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.cs"
+        }
+      ]
+    },
+    "embedded-php": {
+      "name": "meta.embedded.php.core",
+      "begin": "(<)(php)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(php)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "text.html.php"
+        }
+      ]
+    },
+    "embedded-ruby": {
+      "name": "meta.embedded.ruby.core",
+      "begin": "(<)(ruby|rb)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(ruby|rb)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.ruby"
+        }
+      ]
+    },
+    "embedded-sql": {
+      "name": "meta.embedded.sql.core",
+      "begin": "(<)(sql)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(sql)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.sql"
+        }
+      ]
+    },
+    "embedded-shell": {
+      "name": "meta.embedded.shell.core",
+      "begin": "(<)(bash|sh|shell|zsh)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(bash|sh|shell|zsh)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.shell"
+        }
+      ]
+    },
+    "embedded-powershell": {
+      "name": "meta.embedded.powershell.core",
+      "begin": "(<)(powershell|ps1|psm1)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(powershell|ps1|psm1)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.powershell"
+        }
+      ]
+    },
+    "embedded-lua": {
+      "name": "meta.embedded.lua.core",
+      "begin": "(<)(lua)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(lua)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.lua"
+        }
+      ]
+    },
+    "embedded-perl": {
+      "name": "meta.embedded.perl.core",
+      "begin": "(<)(perl)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(perl)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.perl"
+        }
+      ]
+    },
+    "embedded-r": {
+      "name": "meta.embedded.r.core",
+      "begin": "(<)(r)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(r)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.r"
+        }
+      ]
+    },
+    "embedded-scala": {
+      "name": "meta.embedded.scala.core",
+      "begin": "(<)(scala)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(scala)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.scala"
+        }
+      ]
+    },
+    "embedded-dart": {
+      "name": "meta.embedded.dart.core",
+      "begin": "(<)(dart)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(dart)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.dart"
+        }
+      ]
+    },
+    "embedded-elixir": {
+      "name": "meta.embedded.elixir.core",
+      "begin": "(<)(elixir)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(elixir)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.elixir"
+        }
+      ]
+    },
+    "embedded-haskell": {
+      "name": "meta.embedded.haskell.core",
+      "begin": "(<)(haskell)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(haskell)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.haskell"
+        }
+      ]
+    },
+    "embedded-objectivec": {
+      "name": "meta.embedded.objectivec.core",
+      "begin": "(<)(objectivec|objc)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(objectivec|objc)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.objc"
+        }
+      ]
+    },
+    "embedded-assembly": {
+      "name": "meta.embedded.assembly.core",
+      "begin": "(<)(assembly|asm)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(assembly|asm)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.asm"
+        }
+      ]
+    },
+    "embedded-solidity": {
+      "name": "meta.embedded.solidity.core",
+      "begin": "(<)(solidity|sol)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(solidity|sol)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.solidity"
+        }
+      ]
+    },
+    "embedded-graphql": {
+      "name": "meta.embedded.graphql.core",
+      "begin": "(<)(graphql)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(graphql)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.graphql"
+        }
+      ]
+    },
+    "embedded-json": {
+      "name": "meta.embedded.json.core",
+      "begin": "(<)(json)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(json)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.json"
+        }
+      ]
+    },
+    "embedded-json5": {
+      "name": "meta.embedded.json5.core",
+      "begin": "(<)(json5)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(json5)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.json5"
+        }
+      ]
+    },
+    "embedded-jsonc": {
+      "name": "meta.embedded.jsonc.core",
+      "begin": "(<)(jsonc)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(jsonc)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.jsonc"
+        }
+      ]
+    },
+    "embedded-yaml": {
+      "name": "meta.embedded.yaml.core",
+      "begin": "(<)(yaml|yml)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(yaml|yml)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.yaml"
+        }
+      ]
+    },
+    "embedded-toml": {
+      "name": "meta.embedded.toml.core",
+      "begin": "(<)(toml)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(toml)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.toml"
+        }
+      ]
+    },
+    "embedded-xml": {
+      "name": "meta.embedded.xml.core",
+      "begin": "(<)(xml)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(xml)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "text.xml"
+        }
+      ]
+    },
+    "embedded-markdown": {
+      "name": "meta.embedded.markdown.core",
+      "begin": "(<)(markdown|md)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(markdown|md)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "text.html.markdown"
+        }
+      ]
+    },
+    "embedded-mdx": {
+      "name": "meta.embedded.mdx.core",
+      "begin": "(<)(mdx)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(mdx)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "text.html.markdown"
+        }
+      ]
+    },
+    "embedded-dockerfile": {
+      "name": "meta.embedded.dockerfile.core",
+      "begin": "(<)(dockerfile)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(dockerfile)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.dockerfile"
+        }
+      ]
+    },
+    "embedded-angular": {
+      "name": "meta.embedded.angular.core",
+      "begin": "(<)(angular)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(angular)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.ts"
+        }
+      ]
+    },
+    "embedded-vue": {
+      "name": "meta.embedded.vue.core",
+      "begin": "(<)(vue)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(vue)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.vue"
+        }
+      ]
+    },
+    "embedded-less": {
+      "name": "meta.embedded.less.core",
+      "begin": "(<)(less)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(less)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.less"
+        }
+      ]
+    },
+    "embedded-scss": {
+      "name": "meta.embedded.scss.core",
+      "begin": "(<)(scss)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(scss)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.scss"
+        }
+      ]
+    },
+    "embedded-flow": {
+      "name": "meta.embedded.flow.core",
+      "begin": "(<)(flow)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(flow)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.js"
+        }
+      ]
+    },
+    "embedded-svelte": {
+      "name": "meta.embedded.svelte.core",
+      "begin": "(<)(svelte)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(svelte)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.svelte"
+        }
+      ]
+    },
+    "embedded-properties": {
+      "name": "meta.embedded.properties.core",
+      "begin": "(<)(properties)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(properties)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.ini"
+        }
+      ]
+    },
+    "embedded-astro": {
+      "name": "meta.embedded.astro.core",
+      "begin": "(<)(astro)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(astro)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.astro"
+        }
+      ]
+    },
+    "embedded-jinja": {
+      "name": "meta.embedded.jinja.core",
+      "begin": "(<)(jinja|jinja2)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(jinja|jinja2)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "text.html.basic"
+        }
+      ]
+    },
+    "embedded-twig": {
+      "name": "meta.embedded.twig.core",
+      "begin": "(<)(twig)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(twig)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "text.html.basic"
+        }
+      ]
+    },
+    "embedded-zig": {
+      "name": "meta.embedded.zig.core",
+      "begin": "(<)(zig)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(zig)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.zig"
+        }
+      ]
+    },
+    "embedded-wgsl": {
+      "name": "meta.embedded.wgsl.core",
+      "begin": "(<)(wgsl)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(wgsl)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.wgsl"
+        }
+      ]
+    },
+    "embedded-protobuf": {
+      "name": "meta.embedded.protobuf.core",
+      "begin": "(<)(protobuf|proto)(\\\\s*>)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "end": "(</)(protobuf|proto)(\\\\s*>)",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.tag.begin.core"
+        },
+        "2": {
+          "name": "entity.name.tag.core"
+        },
+        "3": {
+          "name": "punctuation.definition.tag.end.core"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.proto"
         }
       ]
     }
