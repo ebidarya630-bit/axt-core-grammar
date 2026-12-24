@@ -1,33 +1,52 @@
-# AXT CORE TextMate Grammar
+# AXT CORE Language Support for Visual Studio Code
 
-MIT-licensed TextMate grammar for the AXT CORE language, using the `source.core` scope and the primary `.xtcr` extension.
+Official VS Code language-support extension for AXT CORE source files (`.xtcr`).
 
-## Included highlighting
+## Features
 
-- CORE opening, closing, and self-closing tags
-- Tag attributes and quoted values
-- `<!-- ... -->` comments
-- `{{ ... }}` expression interpolation, operators, literals, identifiers, and function calls
-- The special `<mci "language">` selector syntax
-- Embedded HTML, CSS, and JavaScript/JS blocks delegated to their standard TextMate scopes
+- CORE syntax highlighting using the bundled TextMate grammar
+- Embedded-language scopes for the language families declared by the grammar
+- CORE language configuration: comments, brackets, auto-closing pairs, indentation, and folding markers
+- Snippets for CORE documents, HTML/CSS/JavaScript blocks, variables, emit expressions, and MCI
+- Commands to insert a starter document, open the online documentation, and show language information
 
-The embedded-language scopes reflect the currently supported browser bridge. Other foreign-language blocks are preserved by CORE but are not claimed as browser-executable by this grammar.
+## Install from source
 
-## Validation
+1. Clone this repository.
+2. Open it in Visual Studio Code.
+3. Press F5 to launch an Extension Development Host.
+4. Open or create a `.xtcr` file.
 
-Run:
+For a distributable VSIX package, install the VS Code Extension Manager CLI and run:
 
 ```sh
+npm install
 npm test
+npx @vscode/vsce package
 ```
 
-This validates the grammar JSON, required repository entries, and regular-expression compilation.
+The generated VSIX can be installed with:
 
-## GitHub Linguist
+```sh
+code --install-extension axt-core-language-support-0.2.0.vsix
+```
 
-This is the standalone public grammar repository intended for use with GitHub Linguist's documented `script/add-grammar` workflow. The grammar is MIT-licensed and its primary file extension is `.xtcr`.
+## Commands
 
-Repository: https://github.com/ebidarya630-bit/axt-core-grammar
-Language implementation: https://github.com/ebidarya630-bit/core
+- **CORE: Insert Starter Template** — inserts a small CORE web document into the active `.xtcr` editor.
+- **CORE: Open Documentation** — opens the public CORE documentation.
+- **CORE: Show Language Information** — displays the extension's supported scope.
 
-The grammar provides syntax highlighting only. It does not implement or replace the CORE parser, interpreter, or browser runtime.
+## Runtime boundary
+
+This extension provides editor language support. It does not bundle the CORE runtime, execute source code, or claim that every embedded language is executable by CORE. Use the [CORE implementation](https://github.com/ebidarya630-bit/core) for parsing, analysis, and runtime APIs.
+
+## Related repositories
+
+- [AXT CORE implementation](https://github.com/ebidarya630-bit/core)
+- [CORE TextMate grammar and VS Code extension](https://github.com/ebidarya630-bit/axt-core-grammar)
+- [CORE Showcase](https://github.com/ebidarya630-bit/axt-core-showcase)
+
+## License
+
+MIT. See [LICENSE](LICENSE).

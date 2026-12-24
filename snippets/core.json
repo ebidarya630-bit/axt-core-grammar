@@ -1,0 +1,61 @@
+{
+  "CORE document": {
+    "prefix": "core",
+    "body": [
+      "<core>",
+      "  $0",
+      "</core>"
+    ],
+    "description": "Create a CORE document"
+  },
+  "HTML block": {
+    "prefix": "html",
+    "body": [
+      "<html>",
+      "  $0",
+      "</html>"
+    ],
+    "description": "Insert an HTML block"
+  },
+  "CSS block": {
+    "prefix": "css",
+    "body": [
+      "<css>",
+      "  $0",
+      "</css>"
+    ],
+    "description": "Insert a CSS block"
+  },
+  "JavaScript block": {
+    "prefix": "js",
+    "body": [
+      "<javascript>",
+      "  $0",
+      "</javascript>"
+    ],
+    "description": "Insert a JavaScript block"
+  },
+  "CORE variable": {
+    "prefix": "let",
+    "body": [
+      "<let name=\"${1:name}\" value=\"${2:value}\"/>$0"
+    ],
+    "description": "Declare a CORE variable"
+  },
+  "CORE emit": {
+    "prefix": "emit",
+    "body": [
+      "<emit value=\"{{ ${1:value} }}\"/>$0"
+    ],
+    "description": "Emit an expression value"
+  },
+  "MCI all formatter": {
+    "prefix": "mci-all",
+    "body": [
+      "<mci \"all\">",
+      "  $0",
+      "</mci>"
+    ],
+    "description": "Format all supported embedded blocks with MCI"
+  }
+}

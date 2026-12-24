@@ -1,8 +1,8 @@
 {
-  "name": "axt-core-textmate-grammar",
-  "displayName": "AXT CORE TextMate Grammar",
-  "description": "MIT-licensed TextMate grammar for AXT CORE (.xtcr).",
-  "version": "0.1.0",
+  "name": "axt-core-language-support",
+  "displayName": "AXT CORE Language Support",
+  "description": "Syntax highlighting, CORE snippets, document commands, and language configuration for AXT CORE (.xtcr).",
+  "version": "0.2.0",
   "license": "MIT",
   "engines": {
     "vscode": "^1.85.0"
@@ -18,7 +18,8 @@
         "extensions": [
           ".xtcr"
         ],
-        "scopeName": "source.core"
+        "scopeName": "source.core",
+        "configuration": "./language-configuration.json"
       }
     ],
     "grammars": [
@@ -27,9 +28,39 @@
         "scopeName": "source.core",
         "path": "./syntaxes/core.tmLanguage.json"
       }
+    ],
+    "snippets": [
+      {
+        "language": "core",
+        "path": "./snippets/core.json"
+      }
+    ],
+    "commands": [
+      {
+        "command": "core.insertStarterTemplate",
+        "title": "CORE: Insert Starter Template"
+      },
+      {
+        "command": "core.openDocumentation",
+        "title": "CORE: Open Documentation"
+      },
+      {
+        "command": "core.showLanguageInfo",
+        "title": "CORE: Show Language Information"
+      }
     ]
   },
   "scripts": {
-    "test": "node test/validate.mjs"
-  }
+    "test": "node test/validate.mjs && node test/validate-extension.mjs",
+    "vscode:prepublish": "npm test"
+  },
+  "publisher": "axt",
+  "categories": [
+    "Programming Languages",
+    "Snippets"
+  ],
+  "activationEvents": [
+    "onLanguage:core"
+  ],
+  "main": "./src/extension.js"
 }
